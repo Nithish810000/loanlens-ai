@@ -1,0 +1,6 @@
+customer_id,eligibility_checks,return_visits,loan_page_time,kyc_started,documents_uploaded,offer_views,application_completed,emi_calculator_used,dwell_minutes
+CUST_1001,2,5,24,1,1,5,1,1,24
+CUST_1002,3,3,9,1,0,3,0,1,9
+CUST_1003,2,4,18,1,1,4,0,1,18
+CUST_1004,3,6,29,1,1,6,1,1,29
+CUST_1005,1,0,2,0,0,1,0,1,2
